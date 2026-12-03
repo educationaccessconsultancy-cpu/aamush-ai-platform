@@ -1,4 +1,6 @@
 
+import "./globals.css";
+
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
@@ -39,9 +41,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
